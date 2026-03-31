@@ -1,0 +1,14 @@
+{
+  "name": "self-aware-ai-system",
+  "version": "1.0.0",
+  "description": "A self-aware AI system",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kkdavis888-wq/Cane.git"
+  },
+  "keywords": ["AI", "self-awareness", "learning"],
+  "author": "kkdavis888-wq",
+  "license": "ISC"
+}
